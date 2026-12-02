@@ -1,11 +1,11 @@
 # Group4_YAAR
 ACIT Final Project - Business Website
 # Group Members
-Syeda Shanzay Zehra
-Shanzay Azim
-Amna Siddiqui
-Aneeqa Abid
-Imtisal Mohsin
+Syeda Shanzay Zehra - F26BSCS008 <br>
+Shanzay Azim - F26BSCS010 <br>
+Amna Siddiqui - F26BSCS017 <br>
+Aneeqa Abid - F26BSCS0 <br>
+Imtisal Mohsin - F26BSCS0 <br>
 
 # About YAAR
 This is our 1st semester final group project. It consists of work made from canva and an html website.
