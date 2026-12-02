@@ -1,0 +1,146 @@
+/* This is the main style sheet for all four pages. */
+
+body {
+    background-color: #F5F2E6;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+.header {
+    background-color: #65734B;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    color: #E4B85C;
+    font-family: Georgia, serif;
+}
+
+.menu {
+    background-color: #3F4A32;
+    text-align: center;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+.menu a:hover {
+    color: #E4B85C;
+    text-decoration: underline;
+}
+
+.content {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+h2, h3 {
+    color: #65734B;
+    font-family: Georgia, serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+a {
+    color: #65734B;
+}
+
+a:hover {
+    color: #B17A22;
+}
+
+.main-picture {
+    width: 60%;
+    max-width: 450px;
+    margin: 15px;
+}
+
+.small-picture {
+    width: 180px;
+}
+
+.gallery-picture {
+    width: 60%;
+    max-width: 450px;
+    margin: 10px;
+}
+
+.sticker {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 10px;
+}
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #65734B;
+    padding: 10px;
+}
+
+th {
+    background-color: #65734B;
+    color: white;
+}
+
+.note {
+    font-size: 13px;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #65734B;
+}
+
+input[type="submit"] {
+    background-color: #65734B;
+    color: white;
+    width: 120px;
+    padding: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: #3F4A32;
+}
+
+.footer {
+    background-color: #3F4A32;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Make pictures and the menu fit smaller screens. */
+@media screen and (max-width: 600px) {
+    .menu a {
+        display: block;
+        margin: 10px;
+    }
+
+    .main-picture, .gallery-picture {
+        width: 90%;
+    }
+
+    table {
+        width: 100%;
+        font-size: 13px;
+    }
+}
