@@ -21,6 +21,4 @@ Your space, your scent, your story.
 Our brand theme is mainly green, cream, and golden.
 
 
-<a href="https://github.io">
-  <img src="images/photo1.jpg" width="400" alt="Live Demo Preview">
-</a>
+
