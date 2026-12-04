@@ -20,5 +20,7 @@ Your space, your scent, your story.
 # Theme
 Our brand theme is mainly green, cream, and golden.
 
+#Details
+This brand sells scented candles. As the name suggest it wants to bring warmth and a relax atmosphere. 'YAAR' means friend. People only call those people yaar that they are close and relaxed with. Our candles and management are same as that. It brings a sort of calmness to your life. <br> High Quality candles are made from natural ingredients.The natural ingredients are picked to make your desired scent. 
 
 
